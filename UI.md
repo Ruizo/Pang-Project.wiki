@@ -1,7 +1,7 @@
 # Page Content
 
 * Game Worflow
-  * Start and Main Menu
+  * [Start and Main Menu](https://github.com/Ruizo/Proyecto-1/wiki/UI#game-workflow)
 
 
 # Game Workflow
