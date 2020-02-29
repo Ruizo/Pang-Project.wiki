@@ -57,3 +57,5 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/PTVojE5.gif) | Bird enemy when hit. |
 | ![](https://i.imgur.com/DqdJbkH.gif) | Another bird enemy. |
 | ![](https://i.imgur.com/wreMEQf.gif) | Another bird enemy when hit. |
+| ![](https://i.imgur.com/mctNc4g.gif) | Crab enemy. |
+| ![](https://i.imgur.com/Bry4DjI.png) | Crab enemy when hit. |
