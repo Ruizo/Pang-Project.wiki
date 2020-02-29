@@ -126,7 +126,19 @@ Enemies:
 
 ## Antartica(16) Stage 46
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683389725247275277/unknown.png)
+
 From now, the levels will have ice. That means the floor will be slippery so the difficulty will be harder.
 
 ## Antartica(16) Stage 47
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683390193616552146/unknown.png)
+
+## Antartica(16) Stage 48
+![](https://cdn.discordapp.com/attachments/679760969181954129/683392104025948212/unknown.png)
+
+## Easter Island(17) Stage 49
+![](https://cdn.discordapp.com/attachments/679760969181954129/683392761818382387/unknown.png)
+
+In that level, there's a new thing, hidden plataforms.
+
+## Easter Island(17) Stage 50
+![](https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png)
