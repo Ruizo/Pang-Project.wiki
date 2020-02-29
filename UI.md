@@ -1,6 +1,6 @@
 # Page Content
 
-* [Game Worflowhttps](https://github.com/Ruizo/Proyecto-1/wiki/UI#game-workflow)
+* [Game Worflow](https://github.com/Ruizo/Proyecto-1/wiki/UI#game-workflow)
   * [Start and Main Menu](https://github.com/Ruizo/Proyecto-1/wiki/UI#start-and-main-menu)
 
 
@@ -44,3 +44,16 @@ When the player enters the game, the first screen that will show up is a selecti
 * **Purple:** Name of the level.
 * **Yellow:** Stages that has that level.
 * **Orange:** Instructions to select the level.
+
+## Gameplay screen
+
+When the first level loads, the gameplay will be frozen and a "Ready" text will appear which will blink a few times and when it disappears, the gameplay will start, the play has a number of features on the UI which I will explain below.
+
+![](https://i.imgur.com/iObMouQ.png)
+
+* **Black:** Ready text, when it disappears, the gameplay starts.
+* **Red:** Time left for the level, if the time runs out before the player destroys all bubbles, the player will lose one life.
+* **Blue:** Lifes left that has the player one, if the player loses all his lifes, the game will end.
+* **Yellow:** The level and stage which the player is on. The "HI:" means the highscore that has been achieved on the game.
+* **Purple:** A second player can enter the game if he presses one button (or inserts one coin).
+
