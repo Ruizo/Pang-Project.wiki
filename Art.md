@@ -19,3 +19,27 @@ Pang has different covers depending on the release console/arcade and the region
 ![](https://flyers.arcade-museum.com/flyers_video/mitchell/47000302.jpg)
 
 # Sprites
+## Player 1 sprites
+| Sprites | Description |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/LIWoxDi.gif) | Standard movement of the character when pressed right button. The left movement is the same, inverted. |
+| ![](https://i.imgur.com/0tviq41.gif) | Standard shooting for the character. |
+| ![](https://i.imgur.com/Fipwjc9.gif) | Animation that plays when the player starts climbing a ladder. |
+| ![](https://i.imgur.com/PwwGPDx.gif) | Animation that plays when the player reaches the top of the ladder. |
+| ![](https://i.imgur.com/7ZY4KE6.png) | Sprite that plays when the player gets hit by a bubble or an enemy. |
+| ![](https://i.imgur.com/7rxdQCc.png) | Sprite that plays when the player loses one life. |
+| ![](https://i.imgur.com/mFqYNEI.png) | Remaining lifes of the player. |
+
+## Player 2 sprites
+| Sprites | Description |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/wlECpRU.gif) | Standard movement of the character when pressed right button. The left movement is the same, inverted. |
+| ![](https://i.imgur.com/hATJ6DZ.gif) | Standard shooting for the character. |
+| ![](https://i.imgur.com/pl5xqZi.gif) | Animation that plays when the player starts climbing a ladder. |
+| ![](https://i.imgur.com/afyFbll.gif) | Animation that plays when the player reaches the top of the ladder. |
+| ![](https://i.imgur.com/YniIhp3.png) | Sprite that plays when the player gets hit by a bubble or an enemy. |
+| ![](https://i.imgur.com/8PiHpb0.png) | Sprite that plays when the player loses one life. |
+| ![](https://i.imgur.com/Yscg1x4.png) | Remaining lifes of the player. |
+
+
+
