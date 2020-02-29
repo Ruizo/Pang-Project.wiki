@@ -142,3 +142,9 @@ In that level, there's a new thing, hidden plataforms.
 
 ## Easter Island(17) Stage 50
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png)
+
+#Gameplay
+
+#Controls
+Formerly there weren't any kind of keyboards or control. There were arcades with their joysticks so the controlers were the joystick and their buttons.
+With the joystick, u can move the character, and with the button shoot the hook.
