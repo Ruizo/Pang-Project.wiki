@@ -53,3 +53,7 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/f8LybsO.gif) | Explosion when defeating the small ball. |
 | ![](https://i.imgur.com/wZWkt89.png) | Smallest ball, appears when the small ball is destroyed. |
 | ![](https://i.imgur.com/6V2Itr5.gif) | Explosion when defeating the smallest ball. |
+| ![](https://i.imgur.com/4BFaprC.gif) | Bird enemy. |
+| ![](https://i.imgur.com/PTVojE5.gif) | Bird enemy when hit. |
+| ![](https://i.imgur.com/DqdJbkH.gif) | Another bird enemy. |
+| ![](https://i.imgur.com/wreMEQf.gif) | Another bird enemy when hit. |
