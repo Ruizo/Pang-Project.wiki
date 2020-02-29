@@ -52,9 +52,33 @@ Enemies:
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683371718945013787/unknown.png)
 (txt)
 
-## Barcelona(9) Stage 28
+## Barcelona(10) Stage 28
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683373364534182160/unknown.png)
 (txt)
 
-## Barcelona(9) Stage 29
+## Barcelona(10) Stage 29
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683378516317831238/unknown.png)
+(txt)
+
+## Barcelona(10) Stage 30
+![](https://cdn.discordapp.com/attachments/679760969181954129/683379356453699584/unknown.png)
+(txt)
+
+## Athens(11) Stage 31
+![](https://cdn.discordapp.com/attachments/679760969181954129/683379623798505560/unknown.png)
+(txt)
+
+## Athens(11) Stage 32
+![](https://cdn.discordapp.com/attachments/679760969181954129/683380087726538803/unknown.png)
+(txt)
+
+## Athens(11) Stage 33
+![](https://cdn.discordapp.com/attachments/679760969181954129/683380399703195742/unknown.png)
+(txt)
+
+## Egypt(12) Stage 34
+![](https://cdn.discordapp.com/attachments/679760969181954129/683380755438895185/unknown.png)
+(txt)
+
+## Egypt(12) Stage 35
+![](https://cdn.discordapp.com/attachments/679760969181954129/683381687366844430/unknown.png)
