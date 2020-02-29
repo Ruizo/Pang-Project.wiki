@@ -1,0 +1,6 @@
+1. [Home](https://github.com/Ruizo/Proyecto-1/wiki)
+2. [General Analysis](https://github.com/Ruizo/Proyecto-1/wiki/General-Analysis)
+3. [Design](https://github.com/Ruizo/Proyecto-1/wiki/Design)
+4. [UI](https://github.com/Ruizo/Proyecto-1/wiki/UI)
+5. [Audio](https://github.com/Ruizo/Proyecto-1/wiki/Audio)
+6. [Art](https://github.com/Ruizo/Proyecto-1/wiki/Art)
