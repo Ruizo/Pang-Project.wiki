@@ -59,3 +59,36 @@ When the first level loads, the gameplay will be frozen and a "Ready" text will 
 * **Yellow:** The level and stage which the player is on. The "HI:" means the highscore that has been achieved on the game.
 * **Purple:** A second player can enter the game if he presses one button (or inserts one coin).
 
+## Game Over Screen
+
+The Game Over screen will appear when the player reaches 0 lifes and dies again, when this occurs, the player will be returned to the main menu where he can continue if he inserts more coins.
+
+![](https://i.imgur.com/TGWeOuj.png)
+![](https://i.imgur.com/y61tZsy.png)
+
+## Level/Game Completed
+
+When the player completes one stage a stage completion screen will pop up showing the score the player won based on the time spent on the level, below that, there's text that says "NEXT EXTEND" that means when the player reaches that score, he will automatically win one extra life.
+There are different sketches for the stage completed.
+
+![](https://i.imgur.com/Rp2ID6r.png)
+![](https://i.imgur.com/oeBgA9w.png)
+
+When the player completes the 50 stages that the game has, the game will end and the player will win, the story will come to an end and this ending will show up.
+
+![](https://i.imgur.com/24CWrsz.png)
+![](https://i.imgur.com/NcZ8Y9G.png)
+![](https://i.imgur.com/bUYVNxp.png)
+![](https://i.imgur.com/YvFFMSQ.png)
+![](https://i.imgur.com/LIKfCdI.png)
+![](https://i.imgur.com/iMrZwW9.png)
+![](https://i.imgur.com/V2g7KxQ.png)
+![](https://i.imgur.com/1YOtR7h.png)
+
+And finally the hi-score table will appear letting the player write his name to save the score he has obtained.
+
+![](https://i.imgur.com/vMJ56OU.png)
+
+
+
+
