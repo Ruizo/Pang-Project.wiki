@@ -41,5 +41,15 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/8PiHpb0.png) | Sprite that plays when the player loses one life. |
 | ![](https://i.imgur.com/Yscg1x4.png) | Remaining lifes of the player. |
 
+## Enemies
 
-
+| Sprites | Description |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/mfgRmzl.png) | The big ball, main enemy of the game. |
+| ![](https://i.imgur.com/sPafDxl.gif) | Explosion when defeating the big ball. |
+| ![](https://i.imgur.com/hTsodro.png) | Medium ball, appears when the big ball is destroyed. |
+| ![](https://i.imgur.com/OpMXyjx.gif) | Explosion when defeating the medium ball. |
+| ![](https://i.imgur.com/5yJQZcQ.png) | Small ball, appears when the medium ball is destroyed. |
+| ![](https://i.imgur.com/f8LybsO.gif) | Explosion when defeating the small ball. |
+| ![](https://i.imgur.com/wZWkt89.png) | Smallest ball, appears when the small ball is destroyed. |
+| ![](https://i.imgur.com/6V2Itr5.gif) | Explosion when defeating the smallest ball. |
