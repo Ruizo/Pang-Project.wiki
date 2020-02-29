@@ -26,4 +26,21 @@ This will loop for about three times, after that, the screen will fade black and
 
 If the player presses any button any time on one of the screens mentioned above, the game will start with their intro from the game.
 
-![](https://i.imgur.com/y61tZsy.png)[YT](https://www.youtube.com/watch?v=uXHHDxEk-R0)
+The first screen that will appear it will show a few bubbles going to the mid of the screen and exploding leading to one letter for each bubble that will make the word "PANG" and the logo of the company who made the game and the one who ported to PC. If you click on the image below it will show you a video of the original arcade game.
+<a href="https://www.youtube.com/watch?v=uXHHDxEk-R0" title="Last Resort Intro" rel="nofollow"><img src="https://i.imgur.com/y61tZsy.png" alt="IMAGE ALT TEXT">
+
+If the player waits long enough, a video demonstrating how the game works will show up, this is to give an idea to the player on what will he pay for.
+
+When the player inserts one coin (or presses one button on the PC version), the game will automatically start. On the PC version there's a difficulty select screen, but on the original version there isn't.
+
+## Level Select screen
+
+When the player enters the game, the first screen that will show up is a selection of the level screen, the player can only select levels that he already completed or he will start from the first one, he only has 10 seconds to select one level.
+
+![](https://i.imgur.com/O8jJ6nN.png)
+
+* **Red:** Level select, the player can select on which city he will start.
+* **Blue:** Time left for the player to select one level.
+* **Purple:** Name of the level.
+* **Yellow:** Stages that has that level.
+* **Orange:** Instructions to select the level.
