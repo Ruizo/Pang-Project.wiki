@@ -82,3 +82,26 @@ Enemies:
 
 ## Egypt(12) Stage 35
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683381687366844430/unknown.png)
+(txt)
+
+## Egypt(12) Stage 36
+![](https://cdn.discordapp.com/attachments/679760969181954129/683382821120638980/unknown.png)
+(txt)
+
+## Kenya(13) Stage 37
+![](https://cdn.discordapp.com/attachments/679760969181954129/683383471825223763/unknown.png)
+(txt)
+
+## Kenya(13) Stage 38
+![](https://cdn.discordapp.com/attachments/679760969181954129/683384200224833563/unknown.png)
+(txt)
+
+## Kenya(13) Stage 39
+![](https://cdn.discordapp.com/attachments/679760969181954129/683384898689695758/unknown.png)
+(txt)
+
+## New York(14) Stage 40
+![](https://cdn.discordapp.com/attachments/679760969181954129/683385901770211389/unknown.png)
+(txt)
+
+
