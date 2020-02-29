@@ -104,4 +104,29 @@ Enemies:
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683385901770211389/unknown.png)
 (txt)
 
+## New York(14) Stage 41
+![](https://cdn.discordapp.com/attachments/679760969181954129/683387024958423072/unknown.png)
+(txt)
 
+## New York(14) Stage 42
+![](https://cdn.discordapp.com/attachments/679760969181954129/683387573036515329/unknown.png)
+(txt)
+
+## Maya(15) Stage 43
+![](https://cdn.discordapp.com/attachments/679760969181954129/683388195467165731/unknown.png)
+(txt)
+
+## Maya(15) Stage 44
+![](https://cdn.discordapp.com/attachments/679760969181954129/683388590931312737/unknown.png)
+(txt)
+
+## Maya(15) Stage 45
+![](https://cdn.discordapp.com/attachments/679760969181954129/683389027956949046/unknown.png)
+(txt)
+
+## Antartica(16) Stage 46
+![](https://cdn.discordapp.com/attachments/679760969181954129/683389725247275277/unknown.png)
+From now, the levels will have ice. That means the floor will be slippery so the difficulty will be harder.
+
+## Antartica(16) Stage 47
+![](https://cdn.discordapp.com/attachments/679760969181954129/683390193616552146/unknown.png)
