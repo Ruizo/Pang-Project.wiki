@@ -1,1 +1,60 @@
-a
+# DESIGN
+
+* Contents
+  * Main lore
+  * Analysis of each level
+  * Gameplay
+  * Controls
+
+# Main lore:
+
+Pang's story is based on two brothers who look for balloons that terrify important cities on Earth. There are 17 landmarks, specifically: Mt. Fuji, the mount Keirin, Temple 
+of the Emerald Buddha, Angkor Wat, Ayers Rock, Taj Mahal, Leningrad, Paris, London, Barcelona, ​​Athens, Egypt, Kenya, New York, Mayan ruins, Antarctica and finally 
+Easter Island.
+
+# Analysis of each level
+
+Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.
+
+The main objects are:
+
+* Clock: paralyzes screen bubbles for 2, 4, 6 or 8 s
+
+* Hourglass: slows down for a moment the speed at which bubbles move.
+
+* Dynamite: blow all the bubbles to their minimum size.
+
+* Protective Barrier: serves as a protective field. It will protect us from the impact of a ball. If that will happen, the shield would break and the doll would blink for a few seconds in which it would not die if it touches the balls; After yes. It will appear surrounding the doll of the same color as our player (J1: Blue / J2: Red)
+
+* Lives: during the game, at different levels and even balls, lives are hidden that serve to increase the duration of the game and the attempts in case a ball touches us.
+
+* Fruits: provide extra points for the player. If they wait for them to reach the ground, they will give more points than if they are fired in the air.
+
+* Star: its appearance takes place very rarely. If we catch it, all the balls of that level will disappear and the level will be completed. In addition, we will receive a Lucky Bonus or "Luck Bonus", which will give us 100,000 points.
+
+Enemies:
+
+* Flying red puffer fish: when touched by this creature, we will be poisoned and for a while, when we will blink orange, we will not be able to shoot.
+
+* Flying birds: they will appear on the screen at certain specific moments making a different flight, but always 5 birds in a row, one behind the other. If they also touch us, they will leave us poisoned for a while like red puffer fish.
+
+* Crocodiles: this harmless creature, will only try to help you clean the phases by eating the balls. This is useful if your goal is not to get the best score. In addition, if they are fired propitiously, they can be launched to either side of the screen causing an explosion in which if any bubble falls, we will be rewarded with 5000 points per burst bubble.
+
+## London(9) Stage 25
+![](https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png)
+(texto)
+
+## London(9) Stage 26
+![](https://cdn.discordapp.com/attachments/679760969181954129/683370726228885582/unknown.png)
+(text)
+
+## London(9) Stage 27
+![](https://cdn.discordapp.com/attachments/679760969181954129/683371718945013787/unknown.png)
+(txt)
+
+## Barcelona(9) Stage 28
+![](https://cdn.discordapp.com/attachments/679760969181954129/683373364534182160/unknown.png)
+(txt)
+
+## Barcelona(9) Stage 29
+![](https://cdn.discordapp.com/attachments/679760969181954129/683378516317831238/unknown.png)
