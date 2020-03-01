@@ -64,3 +64,16 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/54tKOro.gif) | Big bird enemy. |
 | ![](https://i.imgur.com/dVdccNT.gif) | Big bird enemy when hit. |
 | ![](https://i.imgur.com/8UqWXQK.png) | Big bird enemy attacking. |
+
+## Power Ups
+| Sprites | Description |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/Bisu0Ks.png) | Vulcan Missile power up. |
+| ![](https://i.imgur.com/5S9aWS1.png) | Power Wire power up. |
+| ![](https://i.imgur.com/ZAYXbuG.png) | Double Wire power up. |
+| ![](https://i.imgur.com/E6P1Go9.gif) | Dynamite power up. |
+| ![](https://i.imgur.com/Qx5nJRB.gif) | Invincible power up. |
+| ![](https://i.imgur.com/IrLht83.png) | Slow time power up. |
+| ![](https://i.imgur.com/WE32yb6.png) | . |
+
+
