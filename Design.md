@@ -44,6 +44,7 @@ Enemies:
 * Hermit crab: Spawns on the ground ,climbs and after fall on top of the player. Has one health.
 
 * Bird: Goes in a circle and has two health.
+![](https://i.imgur.com/4BFaprC.gif)
 
 
 ## London(9) Stage 25
