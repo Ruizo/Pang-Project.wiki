@@ -102,7 +102,7 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/tABkLLv.png) | Standard wall. |
 | ![](https://i.imgur.com/CQarYhy.png) | Breakable wall. |
 | ![](https://i.imgur.com/rHR9OhQ.gif) | Standard wall when it breaks. |
-
+| ![](https://i.imgur.com/Z19sfK2.png) | Slippery floor. |
 
 # Backgrounds/Level Art
 
