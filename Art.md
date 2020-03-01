@@ -1,4 +1,12 @@
 # Page Content
+* [Mood ANalysis and Concept Art](https://github.com/Ruizo/Proyecto-1/wiki/Art#mood-analysis-and-concept-art) 
+  * [Covers](https://github.com/Ruizo/Proyecto-1/wiki/Art#covers)
+* [Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#sprites)
+  * [Player 1 Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#player-1-sprites)
+  * [Player 2 Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#player-2-sprites)
+  * [Enemies](https://github.com/Ruizo/Proyecto-1/wiki/Art#enemies)
+  * [Power Ups](https://github.com/Ruizo/Proyecto-1/wiki/Art#power-ups)
+  * [Environment](https://github.com/Ruizo/Proyecto-1/wiki/Art#environment)
 
 # Mood analysis and Concept Art
 
@@ -94,6 +102,12 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/CQarYhy.png) | Breakable wall. |
 | ![](https://i.imgur.com/rHR9OhQ.gif) | Standard wall when it breaks. |
 
+
+# Backgrounds
+
+Each level has a different background, and each stage of each level has a modified version of the background, starting with a sunny one, then a sunset one and finally a night one.
+
+![](https://www.spriters-resource.com/resources/sheets/26/28273.png)
 
 
 
