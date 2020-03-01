@@ -26,13 +26,14 @@ The main objects are:
 
 * Protective Barrier: serves as a protective field. It will protect us from the impact of a ball. If that will happen, the shield would break and the doll would blink for a few seconds in which it would not die if it touches the balls; After yes. It will appear surrounding the doll of the same color as our player (J1: Blue / J2: Red)
 
-* Lives: during the game, at different levels and even balls, lives are hidden that serve to increase the duration of the game and the attempts in case a ball touches us.
+* Lifes: during the game, at different levels and even balls, lives are hidden that serve to increase the duration of the game and the attempts in case a ball touches us.
 
 * Fruits: provide extra points for the player. If they wait for them to reach the ground, they will give more points than if they are fired in the air.
 
 * Star: its appearance takes place very rarely. If we catch it, all the balls of that level will disappear and the level will be completed. In addition, we will receive a Lucky Bonus or "Luck Bonus", which will give us 100,000 points.
 
 Enemies:
+* The main enemy is the balloon. The balloon has 4 stages, the first one is the biggest and is decreasing in size until it disappears.
 
 * Flying red puffer fish: when touched by this creature, we will be poisoned and for a while, when we will blink orange, we will not be able to shoot.
 
