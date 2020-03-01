@@ -7,6 +7,7 @@
   * [Enemies](https://github.com/Ruizo/Proyecto-1/wiki/Art#enemies)
   * [Power Ups](https://github.com/Ruizo/Proyecto-1/wiki/Art#power-ups)
   * [Environment](https://github.com/Ruizo/Proyecto-1/wiki/Art#environment)
+* [Backgrounds/Level Art](https://github.com/Ruizo/Proyecto-1/wiki/Art#backgroundslevel-art)
 
 # Mood analysis and Concept Art
 
