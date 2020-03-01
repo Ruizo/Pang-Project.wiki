@@ -2,6 +2,7 @@
 * [Mood Analysis and Concept Art](https://github.com/Ruizo/Proyecto-1/wiki/Art#mood-analysis-and-concept-art) 
   * [Covers](https://github.com/Ruizo/Proyecto-1/wiki/Art#covers)
 * [Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#sprites)
+  * [All Sprites in .png](https://github.com/Ruizo/Proyecto-1/wiki/Art#all-sprites-in-png)
   * [Player 1 Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#player-1-sprites)
   * [Player 2 Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#player-2-sprites)
   * [Enemies](https://github.com/Ruizo/Proyecto-1/wiki/Art#enemies)
