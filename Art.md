@@ -75,6 +75,26 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/Qx5nJRB.gif) | Invincible power up. |
 | ![](https://i.imgur.com/IrLht83.png) | Slow time power up. |
 | ![](https://i.imgur.com/WE32yb6.png) | Stop Time. |
-| ![](https://i.imgur.com/bQr9qFK.png) | Stop Time. |
+| ![](https://i.imgur.com/bQr9qFK.png) | ??? |
+
+## Environment
+**Warning:** There are a few sprites of the ones shown below that are exactly the same but in another color, we have just put one of each in one color.
+| Sprites | Description |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/Bisu0Ks.png) | Standard small floor. |
+| ![](https://i.imgur.com/DST9dMY.png) | Breakable small floor. |
+| ![](https://i.imgur.com/UTSEddP.gif) | Small floor when it breaks. |
+| ![](https://i.imgur.com/eSxwaSu.png) | Standard medium floor. |
+| ![](https://i.imgur.com/8YIvgS4.png) | Breakable medium floor. |
+| ![](https://i.imgur.com/CZnu2ie.gif) | Medium floor when it breaks. |
+| ![](https://i.imgur.com/uC2KEQf.png) | Standard floor. |
+| ![](https://i.imgur.com/82aSsF6.png) | Breakable floor. |
+| ![](https://i.imgur.com/OgfzNoD.gif) | Standard floor when it breaks. |
+| ![](https://i.imgur.com/tABkLLv.png) | Standard wall. |
+| ![](https://i.imgur.com/CQarYhy.png) | Breakable wall. |
+| ![](https://i.imgur.com/rHR9OhQ.gif) | Standard wall when it breaks. |
+
+
+
 
 
