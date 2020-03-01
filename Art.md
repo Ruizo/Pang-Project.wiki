@@ -91,7 +91,7 @@ Below we combined all of them into gifs to show how they look (they are speeded 
 | ![](https://i.imgur.com/E6P1Go9.gif) | Dynamite power up. |
 | ![](https://i.imgur.com/Qx5nJRB.gif) | Invincible power up. |
 | ![](https://i.imgur.com/IrLht83.png) | Slow time power up. |
-| ![](https://i.imgur.com/WE32yb6.png) | Stop Time. |
+| ![](https://i.imgur.com/WE32yb6.png) | Stop Time power up. |
 | ![](https://i.imgur.com/bQr9qFK.png) | Bonus star. |
 
 ## Environment
