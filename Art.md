@@ -103,7 +103,7 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/rHR9OhQ.gif) | Standard wall when it breaks. |
 
 
-# Backgrounds
+# Backgrounds/Level Art
 
 Each level has a different background, and each stage of each level has a modified version of the background, starting with a sunny one, then a sunset one and finally a night one.
 
