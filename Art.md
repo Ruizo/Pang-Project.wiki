@@ -81,7 +81,7 @@ Pang has different covers depending on the release console/arcade and the region
 **Warning:** There are a few sprites of the ones shown below that are exactly the same but in another color, we have just put one of each in one color.
 | Sprites | Description |
 | ------------- | ------------- |
-| ![](https://i.imgur.com/Bisu0Ks.png) | Standard small floor. |
+| ![](https://i.imgur.com/BysgwCx.png) | Standard small floor. |
 | ![](https://i.imgur.com/DST9dMY.png) | Breakable small floor. |
 | ![](https://i.imgur.com/UTSEddP.gif) | Small floor when it breaks. |
 | ![](https://i.imgur.com/eSxwaSu.png) | Standard medium floor. |
