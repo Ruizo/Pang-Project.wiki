@@ -74,6 +74,7 @@ Pang has different covers depending on the release console/arcade and the region
 | ![](https://i.imgur.com/E6P1Go9.gif) | Dynamite power up. |
 | ![](https://i.imgur.com/Qx5nJRB.gif) | Invincible power up. |
 | ![](https://i.imgur.com/IrLht83.png) | Slow time power up. |
-| ![](https://i.imgur.com/WE32yb6.png) | . |
+| ![](https://i.imgur.com/WE32yb6.png) | Stop Time. |
+| ![](https://i.imgur.com/bQr9qFK.png) | Stop Time. |
 
 
