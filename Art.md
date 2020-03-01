@@ -28,6 +28,13 @@ Pang has different covers depending on the release console/arcade and the region
 ![](https://flyers.arcade-museum.com/flyers_video/mitchell/47000302.jpg)
 
 # Sprites
+## All Sprites in .png
+
+We have put all the sprites from the game in a imgur folder to use when we need them. Here's the link.
+
+[All .png sprites](https://imgur.com/a/vtIouRw)
+
+Below we combined all of them into gifs to show how they look (they are speeded but to have an idea).
 ## Player 1 sprites
 | Sprites | Description |
 | ------------- | ------------- |
