@@ -35,11 +35,16 @@ The main objects are:
 Enemies:
 * The main enemy is the balloon. The balloon has 4 stages, the first one is the biggest and is decreasing in size until it disappears.
 
-* Flying red puffer fish: when touched by this creature, we will be poisoned and for a while, when we will blink orange, we will not be able to shoot.
+* Crab: The crab anb the Humming-bird are the only animals that can bit the ballons. the crab has two health.
 
-* Flying birds: they will appear on the screen at certain specific moments making a different flight, but always 5 birds in a row, one behind the other. If they also touch us, they will leave us poisoned for a while like red puffer fish.
+* Owl: Goes in a straight line and has two health.
 
-* Crocodiles: this harmless creature, will only try to help you clean the phases by eating the balls. This is useful if your goal is not to get the best score. In addition, if they are fired propitiously, they can be launched to either side of the screen causing an explosion in which if any bubble falls, we will be rewarded with 5000 points per burst bubble.
+* Humming-bird: The other animal that can hit balloons. Goes in a straight line and has two health.
+
+* Hermit crab: Spawns on the ground ,climbs and after fall on top of the player. Has one health.
+
+* Bird: Goes in a circle and has two health.
+
 
 ## London(9) Stage 25
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png)
