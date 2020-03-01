@@ -5,7 +5,7 @@
   * [Level Select Screen](https://github.com/Ruizo/Proyecto-1/wiki/UI#level-select-screen)
   * [Gameplay Screen](https://github.com/Ruizo/Proyecto-1/wiki/UI#gameplay-screen)
   * [Level/Game Completed](https://github.com/Ruizo/Proyecto-1/wiki/UI#levelgame-completed)
-*UI Navigation Map
+* UI Navigation Map
 
 
 # Game Workflow
