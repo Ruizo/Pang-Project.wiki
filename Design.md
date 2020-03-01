@@ -138,7 +138,7 @@ In that level, there's a new thing, hidden plataforms.
 # Controls
 Formerly there weren't any kind of keyboards or control. There were arcades with their joysticks so the controlers were the joystick and their buttons.
 
-Constrols:
+Controls:
 * 8-way joysticks to move your character
 * One button to shoot your harpoon
 * Two buttons wich you can choose single player or multi player.
