@@ -208,7 +208,7 @@ The main provider of points are ballons. To pop one of them gives a precise amou
 
 Not all walls/floors are breakable, but in some levels they must broken so that some balls are freed in order to complete the level.
 
-Consideration must be done in the aspect that the amount of time provided per level means the player will loose a life and sart that level again if he isn't able to complete it under taht amount of seconds.
+Consideration must be done in the aspect that the amount of time provided per level means the player will loose a life and sart that level again if he isn't able to complete it under that amount of seconds.
 
 As some walls can't be broken, some levels appear to have wood-stairs so the players can climb through them so they get up a platform or to the other side of a wall. Ususally their appearance means the obligation to use them fro completing that level.
 
