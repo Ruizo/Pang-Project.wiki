@@ -20,7 +20,7 @@
 * [Stages 34 to 35](https://www.youtube.com/watch?v=HpoGzxSW094&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=16)
 * [Stages 36 to 38](https://www.youtube.com/watch?v=ILEMUzExTDk&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=17)
 * [Stages 39 to 40](https://www.youtube.com/watch?v=nVyPp4L8xuk&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=18)
-* [Panic Mode](https://www.youtube.com/watch?v=yV4zdmsdSX8&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=25)
+* [Panic Mode](https://www.youtube.com/watch?v=ekwAQWnI7s8&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=25)
 
 ***
 
