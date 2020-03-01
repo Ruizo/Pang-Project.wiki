@@ -47,6 +47,8 @@ Enemies:
 * Bird: Goes in a circle and has two health.
 
 
+## Mt. Fuji(1) Stage 1
+![](https://lh3.googleusercontent.com/B1UvLmZhzQ8pxV6MD5DPKN-toyHdqzs8a1q4VNaTOS1MLZYRmfNknanNJ89f0_QpigGhhfDp1An0Ja2vi1MsanPktqBnZfRqxXw_wL0T)
 
 ## London(9) Stage 25
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png)
