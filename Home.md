@@ -1,5 +1,5 @@
 # Pang Wiki! 
-Welcome the wiki of the game about the **Buster Brothers**: two guys who are requested to save the world of the terrifying bouncing baloons that are frightening several Earth's landmarks, from the Mt. Fuji to Barcelona, Taj Mahal, and more locations.
+Welcome the wiki of the game about the **Buster Brothers**: two guys who are requested to save the world from the terrifying threat that a bunch of bouncing baloons are, frightening and destroying several Earth's landmarks. The adventure will take you and our two heroes from the Mt. Fuji to Barcelona, Taj Mahal, and more iconical Earth's locations.
 
 ![](https://gamingpicks.files.wordpress.com/2014/05/pang_level_02.png "First Stage of the game")
 
