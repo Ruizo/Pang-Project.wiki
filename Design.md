@@ -48,7 +48,7 @@ Enemies:
 
 
 ## Mt. Fuji(1) Stage 1
-![](https://keep.google.com/u/4/media/v2/1WJBpumbOY-6TZgQfrsQuG4wXXk8pMgwJasD64uWKVHXsKgX_Yt50pFOBoBoXTgc/1DeYUj_SiyKFFxDR75HNbKPST9TgRq4luE1MzEmsEHw1LWeDP8sVpS7vGTOoiHQ?)
+![](https://keep.google.com/u/4/media/v2/1WJBpumbOY-6TZgQfrsQuG4wXXk8pMgwJasD64uWKVHXsKgX_Yt50pFOBoBoXTgc/1DeYUj_SiyKFFxDR75HNbKPST9TgRq4luE1MzEmsEHw1LWeDP8sVpS7vGTOoiHQ)
 
 ## Mt. Fuji(1) Stage 2
 ![](https://keep.google.com/u/4/media/v2/1-Vp-Y9NdLKvLJYtL-oJIiFfF9CiPd4C0BXPMfQfzR8WlL6WhLTW83khUywJ851M/1NSq8P78NVzU1FtzCAJjwOB8SoHKTpN_0lwtF8nrT2yYGb4DK4Lgs3EOP_6gvdw8?accept=image/gif,image/jpeg,image/jpg,image/png,image/webp,audio/aac&sz=1600)
