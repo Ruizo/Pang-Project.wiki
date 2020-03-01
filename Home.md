@@ -7,10 +7,10 @@ Welcome the wiki of the game about the **Buster Brothers**: two guys who are req
 This wiki is made is made and supported by 4 CITM UPC _(Centre de la Imatge i Tecnologia Multimèdia de la Universitat Politécnica de Catalunya)_ students:
 | Names         | Git Usernames | Team role  |
 | :-------------: |:-------------:| -----:|
-| Marc Ruiz      | Ruizo          | Art & Code|
-| Isaac Digón    | ---            |   Game Desing & Code |
-| Oriol Valverde | Makinilla-maker     |   Game desing & Code |
-| Ignasi Pardo   | KuronoaScarlet      | Game Analysis & Code |
+| Marc Ruiz      | [Ruizo](https://github.com/Ruizo) | Art & Code|
+| Isaac Digón    | [isaac553876299](https://github.com/isaac553876299) |   Game Desing & Code |
+| Oriol Valverde | [Makinilla-maker ](https://github.com/Makinilla-maker)    |   Game desing & Code |
+| Ignasi Pardo   | [KuronoaScarlet](https://github.com/KuronoaScarlet)      | Game Analysis & Code |
 
  ## Index 
 Click on the following links to browse through all the pages, tips, and general information you'll need to know about Pang!
