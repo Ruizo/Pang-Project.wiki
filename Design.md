@@ -43,87 +43,67 @@ Enemies:
 
 ## London(9) Stage 25
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png)
-(texto)
 
 ## London(9) Stage 26
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683370726228885582/unknown.png)
-(text)
 
 ## London(9) Stage 27
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683371718945013787/unknown.png)
-(txt)
 
 ## Barcelona(10) Stage 28
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683373364534182160/unknown.png)
-(txt)
+
 
 ## Barcelona(10) Stage 29
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683378516317831238/unknown.png)
-(txt)
 
 ## Barcelona(10) Stage 30
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683379356453699584/unknown.png)
-(txt)
 
 ## Athens(11) Stage 31
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683379623798505560/unknown.png)
-(txt)
 
 ## Athens(11) Stage 32
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683380087726538803/unknown.png)
-(txt)
 
 ## Athens(11) Stage 33
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683380399703195742/unknown.png)
-(txt)
 
 ## Egypt(12) Stage 34
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683380755438895185/unknown.png)
-(txt)
 
 ## Egypt(12) Stage 35
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683381687366844430/unknown.png)
-(txt)
 
 ## Egypt(12) Stage 36
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683382821120638980/unknown.png)
-(txt)
 
 ## Kenya(13) Stage 37
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683383471825223763/unknown.png)
-(txt)
 
 ## Kenya(13) Stage 38
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683384200224833563/unknown.png)
-(txt)
 
 ## Kenya(13) Stage 39
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683384898689695758/unknown.png)
-(txt)
 
 ## New York(14) Stage 40
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683385901770211389/unknown.png)
-(txt)
 
 ## New York(14) Stage 41
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683387024958423072/unknown.png)
-(txt)
 
 ## New York(14) Stage 42
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683387573036515329/unknown.png)
-(txt)
 
 ## Maya(15) Stage 43
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683388195467165731/unknown.png)
-(txt)
 
 ## Maya(15) Stage 44
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683388590931312737/unknown.png)
-(txt)
 
 ## Maya(15) Stage 45
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683389027956949046/unknown.png)
-(txt)
 
 ## Antartica(16) Stage 46
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683389725247275277/unknown.png)
@@ -146,6 +126,12 @@ In that level, there's a new thing, hidden plataforms.
 
 # Gameplay
 
+
+
 # Controls
 Formerly there weren't any kind of keyboards or control. There were arcades with their joysticks so the controlers were the joystick and their buttons.
-With the joystick, u can move the character, and with the button shoot the hook.
+
+Constrols:
+* 8-way joysticks to move your character
+* One button to shoot your harpoon
+* Two buttons wich you can choose single player or multi player.
