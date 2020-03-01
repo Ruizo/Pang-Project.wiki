@@ -59,53 +59,53 @@ With these elements put together, this original version of the game manages to c
 
 
 ## Mt. Fuji(1) Stage 1
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png)
 ## Mt. Fuji(1) Stage 2
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png)
 ## Mt. Fuji(1) Stage 3
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png)
 ## Mt. Keirin(2) Stage 4
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787113501688074/2-4.png)
 ## Mt. Keirin(2) Stage 5
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787117121372210/2-5.png)
 ## Mt. Keirin(2) Stage 6
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787167981371469/2-6.png)
 ## Emerald Temple(3) Stage 7
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787122552995909/3-7.png)
 ## Emerald Temple(3) Stage 8
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787123660554249/3-8.png)
 ## Emerald Temple(3) Stage 9
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787125459779684/3-9.png)
 ## Ankor Watt(4) Stage 10
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787128471289950/4-10.png)
 ## Ankor Watt(4) Stage 11
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787426308685956/4-11.png)
 ## Ankor Watt(4) Stage 12
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787173618516031/4-12.png)
 ## Australia(5) Stage 13
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787170389033154/5-13.png)
 ## Australia(5) Stage 14
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787180254298144/5-14.png)
 ## Australia(5) Stage 15
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787183202631716/5-15.png)
 ## Taj Mahal(6) Stage 16
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787191197106191/6-16.png)
 ## Taj Mahal(6) Stage 17
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787195005272135/6-17.png)
 ## Taj Mahal(6) Stage 18
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787199292112902/6-18.png)
 ## Leningrad(7) Stage 19
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787200869040196/7-19.png)
 ## Leningrad(7) Stage 20
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787203192815855/7-20.png)
 ## Leningrad(7) Stage 21
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787204773937262/7-21.png)
 ## Paris(8) Stage 22
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787222033498162/8-22.png)
 ## Paris(8) Stage 23
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787218241978391/8-23.png)
 ## Paris(8) Stage 24
-
+![](https://cdn.discordapp.com/attachments/679760969181954129/683787226718666801/8-24.png)
 ## London(9) Stage 25
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png)
 
