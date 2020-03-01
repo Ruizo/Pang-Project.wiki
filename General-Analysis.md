@@ -10,6 +10,7 @@
 # Market Profile
 ## Genre & Similar Games
 Pang was released on Japan the year 1989, in the middle of the gold era of the Arcade games. It was catalogued as an **Action** game, and it has very similar mechanics to the game lauched on 1983 for the MSX Japanese computer and developed by the Japanese publisher Hudson Soft, called _Cannon Ball_ (also known as the _Bubble Buster_ for the ZX Spectrum). Also, nowadays there is a rip-off version of the game downloadable for Android phones, called _Spheremare_, which was developed by Gamesoul Studios of Poland. 
+
 ![Spheremare Screen Shot](https://1.bp.blogspot.com/_vUhk8MShImU/S3mxPQGACcI/AAAAAAAAABI/y1YshLZsz_w/w1200-h630-p-k-no-nu/sm1h.png "Spheremare Screen Shot")
 ![Bubble Buster Screen Shot](https://photos.wowroms.com/emulators-roms-logo/52/40690/420-420/BubbleBuster.tzx-image.jpg "Bubble Buster Screen Shot")
 
