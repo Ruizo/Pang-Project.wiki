@@ -15,29 +15,35 @@ Easter Island.
 # Analysis of each level
 
 The game follows a pattern which makes levels look very familiar with each other, being the only differences between them:
-#-Amount and distribution of **ballons** (color changes for every level as time passes in the location).
-#-Randomly generated **item drops** (although some of them appear earlier in the game to familiarise the player with them).
-#-Not so random originated **enemies** in certain levels, with different types and amounts.
-#-The most logic-related aspect of the game: **platforms/walls** and their amount, position and endurance (some of them are breakable).
-With this elements put together, this original version of the game manages to create 50 unique levels, with relatively increasing difficulty and complexity.
+* Amount and distribution of **balloons** (color changes for every level as time passes in the location).
+* Randomly generated **item drops** (although some of them appear earlier in the game to familiarise the player with them).
+* Not so random originated **enemies** in certain levels, with different types and amounts.
+* The most logic-related aspect of the game: **platforms/walls** and their amount, position and endurance (some of them are breakable).
 
-The main objects are:
+With these elements put together, this original version of the game manages to create 50 unique levels, with increasing difficulty and complexity.
 
-* Clock: paralyzes screen bubbles for 2, 4, 6 or 8 s
+## The items that may drop are:
+* Vulcan shooter: Provides a weapon that shoots undefinetly in a semiautomatic way, but cannot break walls.
+
+* Double shooter: Provides a weapon that shoots twice the amount of normal shots (that is 2) at the same time.
+
+* Harpoon extender: Provides a weapon that extends the normal shot as a vertical 'wall', which pops ballons for some seconds before dissappearing.
+
+* Clock: paralyzes screen bubbles for 2, 4, 6 or 8 secons.
 
 * Hourglass: slows down for a moment the speed at which bubbles move.
 
 * Dynamite: blow all the bubbles to their minimum size.
 
-* Protective Barrier: serves as a protective field. It will protect us from the impact of a ball. If that will happen, the shield would break and the doll would blink for a few seconds in which it would not die if it touches the balls; After yes. It will appear surrounding the doll of the same color as our player (J1: Blue / J2: Red)
+* Protective Barrier: serves as a protective field. Prevents the player from the impact of a single balloon. After being hit, the shield expires and the player is in a invincible state for some seconds so it can pass through ballons.
 
-* Lifes: during the game, at different levels and even balls, lives are hidden that serve to increase the duration of the game and the attempts in case a ball touches us.
+* Lifes: hidden in different levels and even inside some balloons, lifes increase the players counter and so, the attempts it has to repeat levels.
 
-* Fruits: provide extra points for the player. If they wait for them to reach the ground, they will give more points than if they are fired in the air.
+* Fruits: provide extra points for the player. If they reach the ground, they will give more points than if they are fired in the air.
 
 * Star: its appearance takes place very rarely. If we catch it, all the balls of that level will disappear and the level will be completed. In addition, we will receive a Lucky Bonus or "Luck Bonus", which will give us 100,000 points.
 
-Enemies:
+## Enemies:
 * The main enemy is the balloon. The balloon has 4 stages, the first one is the biggest and is decreasing in size until it disappears.
 
 * Crab: The crab anb the Humming-bird are the only animals that can bit the ballons. the crab has two health.
