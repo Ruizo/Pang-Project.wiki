@@ -70,17 +70,17 @@ Below we combined all of them into gifs to show how they look (they are speeded 
 | ![](https://i.imgur.com/f8LybsO.gif) | Explosion when defeating the small ball. |
 | ![](https://i.imgur.com/wZWkt89.png) | Smallest ball, appears when the small ball is destroyed. |
 | ![](https://i.imgur.com/6V2Itr5.gif) | Explosion when defeating the smallest ball. |
-| ![](https://i.imgur.com/4BFaprC.gif) | Bird enemy. |
-| ![](https://i.imgur.com/PTVojE5.gif) | Bird enemy when hit. |
-| ![](https://i.imgur.com/DqdJbkH.gif) | Another bird enemy. |
-| ![](https://i.imgur.com/wreMEQf.gif) | Another bird enemy when hit. |
+| ![](https://i.imgur.com/4BFaprC.gif) | Owl enemy. |
+| ![](https://i.imgur.com/PTVojE5.gif) | Owl enemy when hit. |
+| ![](https://i.imgur.com/DqdJbkH.gif) | Humming-bird enemy. |
+| ![](https://i.imgur.com/wreMEQf.gif) | Humming-bird enemy when hit. |
 | ![](https://i.imgur.com/mctNc4g.gif) | Crab enemy. |
 | ![](https://i.imgur.com/Bry4DjI.png) | Crab enemy when hit. |
 | ![](https://i.imgur.com/hpKUO6y.gif) | Another crab enemy. |
 | ![](https://i.imgur.com/Zv51RLY.gif) | Another crab enemy when hit. |
-| ![](https://i.imgur.com/54tKOro.gif) | Big bird enemy. |
-| ![](https://i.imgur.com/dVdccNT.gif) | Big bird enemy when hit. |
-| ![](https://i.imgur.com/8UqWXQK.png) | Big bird enemy attacking. |
+| ![](https://i.imgur.com/54tKOro.gif) | Bird enemy. |
+| ![](https://i.imgur.com/dVdccNT.gif) | Bird enemy when hit. |
+| ![](https://i.imgur.com/8UqWXQK.png) | Bird enemy attacking. |
 
 ## Power Ups
 | Sprites | Description |
