@@ -25,7 +25,7 @@
 ***
 
 * [Hurry Up](https://www.youtube.com/watch?v=iGWtBeMll7Y&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=21)
-* [Danger](https://www.youtube.com/watch?v=-Va91Od7DOk&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=26)
+* [Danger](https://www.youtube.com/watch?v=4aBiN_xwncA&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=26)
 * [Continue](https://www.youtube.com/watch?v=DH1kCNPhAK0&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=22)
 * [Game Over](https://www.youtube.com/watch?v=yV4zdmsdSX8&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=24)
 * [Stage Clear](https://www.youtube.com/watch?v=JtlthTvATck&list=PL-vD6rIjXrcKssENfOIeYh7WUKD2mmSR-&index=7)
