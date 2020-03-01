@@ -1,5 +1,5 @@
 # Page Content
-* [Mood ANalysis and Concept Art](https://github.com/Ruizo/Proyecto-1/wiki/Art#mood-analysis-and-concept-art) 
+* [Mood Analysis and Concept Art](https://github.com/Ruizo/Proyecto-1/wiki/Art#mood-analysis-and-concept-art) 
   * [Covers](https://github.com/Ruizo/Proyecto-1/wiki/Art#covers)
 * [Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#sprites)
   * [Player 1 Sprites](https://github.com/Ruizo/Proyecto-1/wiki/Art#player-1-sprites)
