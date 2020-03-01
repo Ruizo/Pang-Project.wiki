@@ -93,4 +93,4 @@ And finally the hi-score table will appear letting the player write his name to 
 
 # UI Navigation Map
 
-![](https://i.imgur.com/5C5UVoO.png)
+![](https://i.imgur.com/hRZgiwp.png)
