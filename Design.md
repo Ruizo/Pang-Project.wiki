@@ -36,15 +36,17 @@ Enemies:
 * The main enemy is the balloon. The balloon has 4 stages, the first one is the biggest and is decreasing in size until it disappears.
 
 * Crab: The crab anb the Humming-bird are the only animals that can bit the ballons. the crab has two health.
+| ![](https://i.imgur.com/mctNc4g.gif) |
 
 * Owl: Goes in a straight line and has two health.
 
 * Humming-bird: The other animal that can hit balloons. Goes in a straight line and has two health.
 
 * Hermit crab: Spawns on the ground ,climbs and after fall on top of the player. Has one health.
+| ![](https://i.imgur.com/hpKUO6y.gif) |
 
 * Bird: Goes in a circle and has two health.
-|![](https://i.imgur.com/4BFaprC.gif)|
+| ![](https://i.imgur.com/4BFaprC.gif) |
 
 
 ## London(9) Stage 25
