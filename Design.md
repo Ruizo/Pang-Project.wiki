@@ -22,12 +22,12 @@ The game follows a pattern which makes levels look very familiar with each other
 
 With these elements put together, this original version of the game manages to create 50 unique levels, with increasing difficulty and complexity.
 
-## The items that may drop are:
-* Vulcan shooter: Provides a weapon that shoots undefinetly in a semiautomatic way, but cannot break walls.
+## The items/power-ups that may drop are:
+* Vulcan missile: Provides a weapon that shoots undefinetly in a semiautomatic way, but cannot break walls.
 
-* Double shooter: Provides a weapon that shoots twice the amount of normal shots (that is 2) at the same time.
+* Double wire: Provides a weapon that shoots twice the amount of normal shots (that is 2) at the same time.
 
-* Harpoon extender: Provides a weapon that extends the normal shot as a vertical 'wall', which pops ballons for some seconds before dissappearing.
+* Harpoon extender/ Power wire: Provides a weapon that extends the normal shot as a vertical 'wall', which pops ballons for some seconds before dissappearing.
 
 * Clock: paralyzes screen bubbles for 2, 4, 6 or 8 secons.
 
@@ -35,7 +35,7 @@ With these elements put together, this original version of the game manages to c
 
 * Dynamite: blow all the bubbles to their minimum size.
 
-* Protective Barrier: serves as a protective field. Prevents the player from the impact of a single balloon. After being hit, the shield expires and the player is in a invincible state for some seconds so it can pass through ballons.
+* Protective Barrier: Protective shield. Prevents the player from the impact of a single balloon. After being hit, the shield expires and the player is in a invincible state for some seconds so it can pass through ballons.
 
 * Lifes: hidden in different levels and even inside some balloons, lifes increase the players counter and so, the attempts it has to repeat levels.
 
@@ -190,8 +190,31 @@ In that level, there's a new thing, hidden plataforms.
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png)
 
 # Gameplay
+## Points system:
+The main provider of points are ballons. To pop one of them gives a precise amount of points depending on its type:
+* Big balls give 50 points each, then split into 2 medium/large balls.
+* Medium/large balls give 10 points, splitting into 2 small balls each.
+* Small balls give 200, splitting into 2 micro balls each.
+* Micro balls give 400 points each, then dissappear as the are the latest layer of ballons.
 
+**The original game considers 3 ways of gettiong extra/bonus points in each level:**
+* There is a special reward for chained splits. After splitting a ball, each one of its same type split right after awards twice the normal amount of points, up to a maximum of 1600 points per micro ball.
 
+* Breakable walls or 'floor' objects award the extra amount of 500 points each, when crashed.
+
+* Time bonus: for every 1 second remaining when the level is completed awards an extra 1000 points.
+
+## Gameplay issues:
+
+Not all walls/floors are breakable, but in some levels they must broken so that some balls are freed in order to complete the level.
+
+Consideration must be done in the aspect that the amount of time provided per level means the player will loose a life and sart that level again if he isn't able to complete it under taht amount of seconds.
+
+As some walls can't be broken, some levels appear to have wood-stairs so the players can climb through them so they get up a platform or to the other side of a wall. Ususally their appearance means the obligation to use them fro completing that level.
+
+Another important consideration is to know how the main weapon to shoot works. The player should understand that if he doesn't shoot continuously, the shots will go up high until he shoots again or they reach top. this way he will get maximum profit of the game system, as the shots going up high leave a vertical trail which pops balloons too.
+
+The player will also learn that missing a shot is not reccomendable, as there is some kind of reload porcess wich isn't shown. The player will know this as HITTING a ball reloads the main weapon instantly, so easy chain shots can be achieved.
 
 # Controls
 Formerly there weren't any kind of keyboards or control. There were arcades with their joysticks so the controlers were the joystick and their buttons.
@@ -200,3 +223,5 @@ Controls:
 * 8-way joysticks to move your character
 * One button to shoot your harpoon
 * Two buttons wich you can choose single player or multi player.
+
+In certain PC emulators for this version of the game, main movement is controlled through the arrow keys and shooting is on the Right Control key.
