@@ -14,7 +14,7 @@ Easter Island.
 
 # Analysis of each level
 
-Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons.
+Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons, exept the ballons.
 
 The main objects are:
 
