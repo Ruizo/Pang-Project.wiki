@@ -14,7 +14,12 @@ Easter Island.
 
 # Analysis of each level
 
-Being a game where the scenario system is repeated a lot, there are no objects and enemies per level, but the same level randomly generates the possibility of an object or enemy summons, exept the ballons.
+The game follows a pattern which makes levels look very familiar with each other, being the only differences between them:
+-Amount and distribution of ballons (color changes for every level as time passes in the location).
+-Randomly generated item drops (although some of them appear earlier in the game to familiarise the player with them).
+-Not so random originated enemies in certain levels, with different types and amounts.
+-The most logic-related aspect of the game: platforms/walls and their amount, position and endurance (some of them are breakable).
+With this elements put together, this original version of the game manages to create 50 uniwue levels, with relatively increasing difficulty and complexity.
 
 The main objects are:
 
