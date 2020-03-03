@@ -64,6 +64,9 @@ With these elements put together, this original version of the game manages to c
 ## Stage 3: MT. FUJI [7-9]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683787122552995909/3-7.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787123660554249/3-8.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787125459779684/3-9.png" width="240" height="130" />
 
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
 ## Mt. Fuji(1) Stage 1
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png)
 ## Mt. Fuji(1) Stage 2
