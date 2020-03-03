@@ -56,6 +56,7 @@ With these elements put together, this original version of the game manages to c
 
 * Bird: Goes in a circle and has two health.
 
+##still in development
 ## Stage : [-]
 <img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
