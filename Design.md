@@ -58,7 +58,7 @@ With these elements put together, this original version of the game manages to c
 
 
 ## Stage 1: MT. KEIRIN [1-3]
-<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png" width="243" height="135" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png" width="243" height="135" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png" width="243" height="135" />
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png" width="240" height="130" />
 ## Stage 2: EMERALD TEMPLE [4-6]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683787113501688074/2-4.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787117121372210/2-5.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787167981371469/2-6.png" width="208" height="116" />
 ## Stage 3: MT. FUJI [7-9]
