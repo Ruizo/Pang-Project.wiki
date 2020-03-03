@@ -71,6 +71,24 @@ With these elements put together, this original version of the game manages to c
 ## Stage 4: ANKOR WATT [10-12]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683787128471289950/4-10.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787426308685956/4-11.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787173618516031/4-12.png" width="240" height="130" />
 
+## Stage 5: AUSTRALIA [13-15]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787170389033154/5-13.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787180254298144/5-14.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787183202631716/5-15.png" width="240" height="130" />
+
+## Stage 6: TAJ MAHAL [16-18]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787191197106191/6-16.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787195005272135/6-17.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787199292112902/6-18.png" width="240" height="130" />
+
+## Stage 7: LENINGRAD [19-21]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787200869040196/7-19.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787203192815855/7-20.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787204773937262/7-21.png" width="240" height="130" />
+
+## Stage 8: PARIS [22-24]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787222033498162/8-22.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787218241978391/8-23.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787226718666801/8-24.png" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
 ## Stage : [-]
 <img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
