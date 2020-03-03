@@ -58,11 +58,11 @@ With these elements put together, this original version of the game manages to c
 
 
 ## Stage 1: MT. KEIRIN [1-3]
-<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png" width="312" height="175" />
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png" width="208" height="116" />
 ## Stage 2: EMERALD TEMPLE [4-6]
-<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787113501688074/2-4.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787117121372210/2-5.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787167981371469/2-6.png" width="312" height="175" />
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787113501688074/2-4.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787117121372210/2-5.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787167981371469/2-6.png" width="208" height="116" />
 ## Stage 3: MT. FUJI [7-9]
-<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787122552995909/3-7.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787123660554249/3-8.png" width="312" height="175" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787125459779684/3-9.png" width="312" height="175" />
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683787122552995909/3-7.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787123660554249/3-8.png" width="208" height="116" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787125459779684/3-9.png" width="208" height="116" />
 
 ## Mt. Fuji(1) Stage 1
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png)
