@@ -56,7 +56,7 @@ With these elements put together, this original version of the game manages to c
 
 * Bird: Goes in a circle and has two health.
 
-##still in development
+
 ## Stage : [-]
 <img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
@@ -87,8 +87,29 @@ With these elements put together, this original version of the game manages to c
 ## Stage 9: LONDON [25-27]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683357857831583778/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683370726228885582/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683371718945013787/unknown.png" width="240" height="130" />
 
-## Stage 10: BARCELONA [-]
+## Stage 10: BARCELONA [28-30]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683373364534182160/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683378516317831238/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683379356453699584/unknown.png" width="240" height="130" />
+
+## Stage 11: ATHENS [31-33]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683379623798505560/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683380087726538803/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683380399703195742/unknown.png" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+
+## Stage : [-]
+<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
 ## Stage : [-]
 <img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
