@@ -108,7 +108,7 @@ With these elements put together, this original version of the game manages to c
 From now on, some levels will have ice. That means the floor will be slippery so the difficulty will be harder.
 
 ## Stage 17: EASTER ISLAND [49-50]
-<img src="https://cdn.discordapp.com/attachments/679760969181954129/683392761818382387/unknown.png" width="240" height="130" /><img src="" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png" width="240" height="130" />
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683392761818382387/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png" width="240" height="130" />
 In that level, there's a new thing, hidden plataforms.
 
 ## Stage : [-]
