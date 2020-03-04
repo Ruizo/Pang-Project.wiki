@@ -149,3 +149,5 @@ Controls:
 * Two buttons wich you can choose single player or multi player.
 
 In certain PC emulators for this version of the game, main movement is controlled through the arrow keys and shooting is on the Right Control key.
+
+[klkl](https://camo.githubusercontent.com/b5da35f7161c755179bd0b2308fdaea82580a888/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3637393736303936393138313935343132392f3638333738373130303635383939313231322f312d312e706e67)
