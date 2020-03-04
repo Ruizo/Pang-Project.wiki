@@ -3,9 +3,9 @@
 * [Design](https://github.com/Ruizo/Proyecto-1/wiki/Design#design)
   * [Main Lore](https://github.com/Ruizo/Proyecto-1/wiki/Design#main-lore)
   * [Analysis of each level](https://github.com/Ruizo/Proyecto-1/wiki/Design#analysis-of-each-level)
+  * [Levels](https://github.com/Ruizo/Proyecto-1/wiki/Design#Levels)
   * [Gameplay](https://github.com/Ruizo/Proyecto-1/wiki/Design#gameplay)
   * [Controls](https://github.com/Ruizo/Proyecto-1/wiki/Design#controls)
-  * [Levels](https://github.com/Ruizo/Proyecto-1/wiki/Design#Levels)
 # Main lore:
 
 Pang's story is based on two brothers who look for balloons that terrify important cities on Earth. There are 17 landmarks, specifically: Mt. Fuji, the mount Keirin, Temple 
