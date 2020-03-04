@@ -56,9 +56,7 @@ With these elements put together, this original version of the game manages to c
 
 * Bird: Goes in a circle and has two health.
 
-
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+# Levels
 
 ## Stage 1: MT. FUJI [1-3]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787106706915408/1-2.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683787110343245858/1-3.png" width="240" height="130" />
@@ -93,26 +91,29 @@ With these elements put together, this original version of the game manages to c
 ## Stage 11: ATHENS [31-33]
 <img src="https://cdn.discordapp.com/attachments/679760969181954129/683379623798505560/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683380087726538803/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683380399703195742/unknown.png" width="240" height="130" />
 
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
+## Stage 12: EGYPT [34-36]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683380755438895185/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683381687366844430/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683382821120638980/unknown.png" width="240" height="130" />
+
+## Stage 13: KENYA [37-39]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683383471825223763/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683384200224833563/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683384898689695758/unknown.png" width="240" height="130" />
+
+## Stage 14: NEW YORK [40-42]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683385901770211389/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683387024958423072/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683387573036515329/unknown.png" width="240" height="130" />
+
+## Stage 15: MAYA [43-45]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683388195467165731/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683388590931312737/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683389027956949046/unknown.png" width="240" height="130" />
+
+## Stage 16: ANTARTICA [46-48]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683389725247275277/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683390193616552146/unknown.png" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683392104025948212/unknown.png" width="240" height="130" />
+From now on, some levels will have ice. That means the floor will be slippery so the difficulty will be harder.
+
+## Stage 17: EASTER ISLAND [49-50]
+<img src="https://cdn.discordapp.com/attachments/679760969181954129/683392761818382387/unknown.png" width="240" height="130" /><img src="" width="240" height="130" /><img src="https://cdn.discordapp.com/attachments/679760969181954129/683393271631708282/unknown.png" width="240" height="130" />
+In that level, there's a new thing, hidden plataforms.
 
 ## Stage : [-]
 <img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
-
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
-
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
-
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
-
-## Stage : [-]
-<img src="" width="240" height="130" /><img src="" width="240" height="130" /><img src="" width="240" height="130" />
 
 ## Mt. Fuji(1) Stage 1
 ![](https://cdn.discordapp.com/attachments/679760969181954129/683787100658991212/1-1.png)
