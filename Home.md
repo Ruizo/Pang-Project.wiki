@@ -3,7 +3,7 @@ Welcome the wiki of the game about the **Buster Brothers**: two guys who are req
 
 ![](https://gamingpicks.files.wordpress.com/2014/05/pang_level_02.png "First Stage of the game")
 
-## Contributors!
+## Contributors and team photo!
 This wiki is made is made and supported by 4 CITM UPC _(Centre de la Imatge i Tecnologia Multimèdia de la Universitat Politécnica de Catalunya)_ students:
 | Names         | Git Usernames | Team role  |
 | :-------------: |:-------------:| -----:|
@@ -12,6 +12,10 @@ This wiki is made is made and supported by 4 CITM UPC _(Centre de la Imatge i Te
 | Oriol Valverde | [Makinilla-maker ](https://github.com/Makinilla-maker)    |   Game desing & Code |
 | Ignasi Pardo   | [KuronoaScarlet](https://github.com/KuronoaScarlet)      | Game Analysis & Code |
 
+And here we have a team photo of everyone of us!
+
+![](https://i.imgur.com/akIiQUz.jpg)
+
  ## Index 
 Click on the following links to browse through all the pages, tips, and general information you'll need to know about Pang!
 + [General Analysis](https://github.com/Ruizo/Proyecto-1/wiki/General-Analysis) 
@@ -19,3 +23,5 @@ Click on the following links to browse through all the pages, tips, and general 
 + [UI](https://github.com/Ruizo/Proyecto-1/wiki/UI) 
 + [Audio](https://github.com/Ruizo/Proyecto-1/wiki/Audio) 
 + [Art](https://github.com/Ruizo/Proyecto-1/wiki/Art) 
+
+
