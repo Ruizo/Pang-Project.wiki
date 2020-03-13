@@ -21,8 +21,8 @@ The reception of the game was really really good, positioning the game in quite 
 ## Hardware & Technical Information
 **Pang** was first released on the Arcades, but later, companies like _Ocean Software_ took the game to different platforms, such as ZX Spectrum, Commodore 64, Amstrad CPC, Commodore Amiga and Atari ST. Much later, the game was lauched for the Play Station,  SNES and the GameBoy as a Legacy edition.
 
-* Original CPU usage: 
-* Original RAM usage:
+* Original CPU usage: Motorola 68000 @ 10 MHz (some later boards 12 MHz)
+* Original RAM usage: 68K RAM: 64 KB WORK RAM + 192 KB VRAM (Shadow)
 * Original Resolution: 420 x 336 Pixels on a Raster Horizontal Standard Monitor
 * Number of Simultaneous Players: 2
 * Maximum number of Players: 2
