@@ -94,3 +94,9 @@ And finally the hi-score table will appear letting the player write his name to 
 # UI Navigation Map
 
 ![](https://i.imgur.com/hRZgiwp.png)
+
+# Spritesheet
+
+![](https://eab.abime.net/attachment.php?attachmentid=13195&d=1171482590)
+
+![](https://eab.abime.net/attachment.php?attachmentid=10126&d=1139076513)
