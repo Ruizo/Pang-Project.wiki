@@ -60,8 +60,34 @@ With these elements put together, this original version of the game manages to c
 ##Collisions
 All collisions have their respective effects either on ythe player or on the game itself:
 
-* Floor.- the player cannot cross the floor down so it stays on surface always (as no jump exists).
+* Player-Floor: the player cannot cross the floor down so it stays on surface always (as no jump exists).
+
+![](https://cdn.discordapp.com/attachments/679760969181954129/688111689505439903/unknown.png)
+
+* Player-Ball: if no shields are being used (which would break), the player will lose one life and the level will reset.
+
+![](https://cdn.discordapp.com/attachments/679760969181954129/688116283597652052/unknown.png)
+
+* Shot-Ball: any type of shot will break any ball so its split into 2 smaller balls or disappear if it already is the smallest.
+
+![](https://cdn.discordapp.com/attachments/679760969181954129/688111609842761772/unknown.png)
+![](https://cdn.discordapp.com/attachments/679760969181954129/688111535771484197/unknown.png)
+
+* Player-PowerUp: the player will gain the effects of the power up he just collided with, and those are stackable.
+
 ![](https://cdn.discordapp.com/attachments/679760969181954129/688111800222220466/unknown.png)
+![](https://cdn.discordapp.com/attachments/679760969181954129/688111866400342065/unknown.png)
+![](https://cdn.discordapp.com/attachments/679760969181954129/688112865399275605/unknown.png)
+
+* Shot-Platform: if the platform or wall is breakable, it will crash into small rocks then disappear, awarding the player some points.
+
+![](https://cdn.discordapp.com/attachments/679760969181954129/688112076316868716/unknown.png)
+|[](https://cdn.discordapp.com/attachments/679760969181954129/688112160291029028/unknown.png)
+
+* Player-FruitItems: collision doesn't stop the player and awards him with extra points.
+
+![](https://cdn.discordapp.com/attachments/679760969181954129/688112590349402364/unknown.png)
+![](https://cdn.discordapp.com/attachments/679760969181954129/688112678421659774/unknown.png)
 
 # Levels
 
