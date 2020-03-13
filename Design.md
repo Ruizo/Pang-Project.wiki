@@ -57,6 +57,12 @@ With these elements put together, this original version of the game manages to c
 
 * Bird: Goes in a circle and has two health.
 
+##Collisions
+All collisions have their respective effects either on ythe player or on the game itself:
+
+* Floor.- the player cannot cross the floor down so it stays on surface always (as no jump exists).
+![](https://cdn.discordapp.com/attachments/679760969181954129/688111800222220466/unknown.png)
+
 # Levels
 
 ## Stage 1: MT. FUJI [1-3]
