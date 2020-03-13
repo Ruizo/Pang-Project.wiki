@@ -82,7 +82,7 @@ All collisions have their respective effects either on ythe player or on the gam
 * Shot-Platform: if the platform or wall is breakable, it will crash into small rocks then disappear, awarding the player some points.
 
 ![](https://cdn.discordapp.com/attachments/679760969181954129/688112076316868716/unknown.png)
-|[](https://cdn.discordapp.com/attachments/679760969181954129/688112160291029028/unknown.png)
+![](https://cdn.discordapp.com/attachments/679760969181954129/688112160291029028/unknown.png)
 
 * Player-FruitItems: collision doesn't stop the player and awards him with extra points.
 
