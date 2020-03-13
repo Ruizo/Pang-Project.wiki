@@ -6,7 +6,7 @@
   * [Gameplay Screen](https://github.com/Ruizo/Proyecto-1/wiki/UI#gameplay-screen)
   * [Level/Game Completed](https://github.com/Ruizo/Proyecto-1/wiki/UI#levelgame-completed)
 * [UI Navigation Map](https://github.com/Ruizo/Proyecto-1/wiki/UI#ui-navigation-map)
-
+* [Spritesheet](https://github.com/Ruizo/Proyecto-1/wiki/UI#spritesheet)
 
 # Game Workflow
 
